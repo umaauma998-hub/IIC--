@@ -1,0 +1,6 @@
+Time(ns)	Operation	SDA	SCL	        ACK
+20	          Start	     0	1	        0                    
+40	         Data Bit7	 1	Toggle	    0
+80	        Data Bit 0   1	Toggle	    0    
+120	          ACK	     1	1	        1               
+140	          Stop	     1	1	        1              
